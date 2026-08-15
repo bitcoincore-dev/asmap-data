@@ -1,0 +1,11 @@
+{
+  "commit": "11c45b6",
+  "dialer_addr": "/ip4/127.0.0.1/tcp/33299/p2p/12D3KooWBoFT6tg9tuUtt2CVaEKrUGhdQU9nfKyZPsfSwVmQ8ake/p2p-circuit/p2p/12D3KooWKaBxgtWocyRpoKHQ1gjS2azSZzk3RazMPPzzp1fKoFVS",
+  "listener_addr": "/ip4/127.0.0.1/tcp/33299/p2p/12D3KooWBoFT6tg9tuUtt2CVaEKrUGhdQU9nfKyZPsfSwVmQ8ake/p2p-circuit/p2p/12D3KooWBAETYForikmMGVQ7GWbJrR3stWkGd4G8Q2zC9tgraWmz",
+  "message_published": true,
+  "message_received": true,
+  "relay_bootstrap": "/ip4/127.0.0.1/tcp/33299/p2p/12D3KooWBoFT6tg9tuUtt2CVaEKrUGhdQU9nfKyZPsfSwVmQ8ake",
+  "run_attempt": 1,
+  "utc_time": "20260815T010635Z",
+  "workflow": "libp2p_relay_gossipsub_roundtrip"
+}
